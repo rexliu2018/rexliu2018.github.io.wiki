@@ -1,6 +1,8 @@
 # nscmfs-web接口文档
 接口大类
 -----------
+[toc]
+-----------
 - [nscmfs-web接口文档](#nscmfs-web接口文档)
     - [nscmfs-service](#nscmfs-service)
         - [1.扫一扫白名单接口](#1扫一扫白名单接口)
